@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Paradoc&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Muhammad%20Zubair%20Khalid&descAlignY=58&descSize=20" width="100%"/>
+<img src="./liquid-banner.svg" width="100%" alt="Paradoc - Business, Sales, Data"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Business+Development+%7C+Sales+%7C+Data+Analytics;Turning+data+into+decisions;Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+dbt;Based+in+Lahore%2C+Pakistan+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing SVG" />
@@ -14,10 +14,9 @@
 
 ## 👋 About Me
 
-- 🎓 BBIT graduate from **UET Lahore**
-- 💼 Experience across **carrier sales, tech sales, and business development**
-- 📊 I sit at the intersection of **business, sales, and data**, translating numbers into actions
-- 🌍 Pursuing graduate studies in **Europe** and entry-level roles in **BD, Sales & Data Analytics**
+- 🎓 Tech graduate from **UET Lahore**
+- 📊 Sitting at the intersection of **business, sales, and data**, translating numbers into actions
+- 🌍 Good roles in **Data Analytics & Data Engineering**
 - 📚 Currently deepening my skills in **Data Engineering, Machine Learning, and BI**
 
 ---
@@ -78,8 +77,6 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/sirPARADOC/sirPARADOC/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
 </div>
-
-> Requires the [Platane/snk](https://github.com/Platane/snk) GitHub Action. Delete this section if you don't set it up.
 
 ---
 
